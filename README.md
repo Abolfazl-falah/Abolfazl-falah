@@ -41,11 +41,13 @@ Hi! I'm **Abolfazl Falahatkar**, a passionate Python developer interested in sof
 
 ---
 
-### 💡 My Motto
+<h2 align="center">💡 My Motto</h2>
 
-
-> در این زاران مه باران بینش  
-> مرا زاده است بانگ آفرینش 🌱
+<h3 align="center" dir="rtl">
+در این زاران مه باران بینش
+<br>
+مرا زاده است بانگ آفرینش 🌱
+</h3>
 
 ---
 
