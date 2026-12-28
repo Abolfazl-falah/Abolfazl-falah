@@ -38,7 +38,7 @@ Hi! I'm **Abolfazl Falahatkar**, a passionate Python developer interested in sof
 - 🚀 Build real-world projects and gain practical experience.
 - 🤝 Collaborate with other developers and learn from them.
 - 🧠 Never stop learning and improving.
-- 
+
 ---
 
 ### 💡 My Motto
