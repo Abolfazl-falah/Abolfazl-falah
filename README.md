@@ -48,7 +48,3 @@ Hi! I'm **Abolfazl Falahatkar**, a passionate Python developer interested in sof
 <br>
 مرا زاده است بانگ آفرینش ✨
 </h3>
-
-<div align="center">
-  <img width="50%"  src="https://github-readme-streak-stats.herokuapp.com/?user=hejazizo&" alt="hejazizo" />
-</div>
