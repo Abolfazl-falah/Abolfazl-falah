@@ -31,11 +31,14 @@ Hi! I'm **Abolfazl Falahatkar**, a passionate Python developer interested in sof
 
 ### 🎯 My Goals
 
-- 🌱 Improve my Python skills.
-- 🚀 Build real-world projects.
-- 🤝 Collaborate with other developers.
-- 🧠 Keep learning and growing.
-
+- 🌱 Become a skilled Python developer.
+- ⚙️ Grow into a professional Data Engineer.
+- 📊 Develop my skills in Data Analysis.
+- 🗄️ Master databases, SQL, and data processing.
+- 🚀 Build real-world projects and gain practical experience.
+- 🤝 Collaborate with other developers and learn from them.
+- 🧠 Never stop learning and improving.
+- 
 ---
 
 ### 💡 My Motto
