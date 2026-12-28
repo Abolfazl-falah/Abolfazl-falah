@@ -51,6 +51,6 @@ Hi! I'm **Abolfazl Falahatkar**, a passionate Python developer interested in sof
 
 ---
 
-### ⭐ Thanks for visiting my profile!
-
-**Happy Coding! 💻🐍**
+<div>
+  <img width="50%"  src="https://github-readme-streak-stats.herokuapp.com/?user=hejazizo&" alt="hejazizo" />
+</div>
