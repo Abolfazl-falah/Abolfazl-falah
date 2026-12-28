@@ -46,7 +46,7 @@ Hi! I'm **Abolfazl Falahatkar**, a passionate Python developer interested in sof
 <h3 align="center" dir="rtl">
 در این زاران مه باران بینش
 <br>
-مرا زاده است بانگ آفرینش 🌱
+مرا زاده است بانگ آفرینش ✨
 </h3>
 
 ---
