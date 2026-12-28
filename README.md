@@ -43,7 +43,9 @@ Hi! I'm **Abolfazl Falahatkar**, a passionate Python developer interested in sof
 
 ### 💡 My Motto
 
-**"Great things are built one line of code at a time."** 💙
+
+> در این زاران مه باران بینش  
+> مرا زاده است بانگ آفرینش 🌱
 
 ---
 
