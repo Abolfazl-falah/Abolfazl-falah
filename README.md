@@ -42,7 +42,6 @@ Hi! I'm **Abolfazl Falahatkar**, a passionate Python developer interested in sof
 ---
 
 <h2 align="center">💡 My Motto
-
 <h3 align="center" dir="rtl">
 در این زاران مه باران بینش
 <br>
