@@ -27,20 +27,6 @@ Hi! I'm **Abolfazl Falahatkar**, a passionate Python developer interested in sof
 | 🐧 Environment | Linux, Bash, Terminal |
 | 💻 Development | Debugging, Problem Solving, Project Development |
 
----
-
-### 🎯 My Goals
-
-- 🌱 Become a skilled Python developer.
-- ⚙️ Grow into a professional Data Engineer.
-- 📊 Develop my skills in Data Analysis.
-- 🗄️ Master databases, SQL, and data processing.
-- 🚀 Build real-world projects and gain practical experience.
-- 🤝 Collaborate with other developers and learn from them.
-- 🧠 Never stop learning and improving.
-
----
-
 <h3 align="center" dir="rtl">
 در این زاران مه باران بینش
 <br>
